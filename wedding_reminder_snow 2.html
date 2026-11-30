@@ -1,0 +1,81 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f7f8f6"><title>До нашей свадьбы — 05.12.2026</title><style>
+:root{--bg:#f7f8f6;--ink:#2f3940;--muted:#75828a;--blue:#dfe9ef;--blue3:#7f98aa;--line:#d8e0e5;--shadow:0 20px 60px rgba(52,67,78,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 100% 0%,rgba(207,222,232,.62),transparent 30%),radial-gradient(circle at 0% 40%,rgba(255,255,255,.92),transparent 25%),var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}.page{width:min(100%,720px);margin:0 auto;padding:18px 14px 54px}.hero{min-height:72svh;display:flex;flex-direction:column;justify-content:center;text-align:center;position:relative;padding:58px 18px 42px;overflow:hidden}.hero:before{content:"";position:absolute;width:270px;height:270px;border-radius:50%;right:-145px;top:-105px;border:1px solid rgba(103,132,151,.14)}.hero:after{content:"✦";position:absolute;left:8%;top:18%;font-size:18px;color:#aabcc8;opacity:.75}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}.date{font-family:"Iowan Old Style","Baskerville","Times New Roman",serif;font-size:clamp(58px,15vw,96px);line-height:.9;letter-spacing:-.045em;color:#3e5361}.names{margin-top:18px;font-family:"Snell Roundhand","Segoe Script",cursive;font-size:clamp(33px,10vw,62px);line-height:1;color:#667f90}.subtitle{margin:18px auto 0;max-width:430px;font-family:"Iowan Old Style","Baskerville",serif;font-size:20px;line-height:1.45;color:#59666e}.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:34px auto 0;max-width:480px}.unit{padding:15px 6px 12px;border-radius:18px;background:rgba(255,255,255,.66);backdrop-filter:blur(10px);border:1px solid rgba(86,109,124,.08);box-shadow:0 10px 24px rgba(53,66,74,.05)}.unit strong{display:block;font-family:"Iowan Old Style","Baskerville",serif;font-size:31px;font-weight:400;line-height:1}.unit span{display:block;margin-top:6px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.today{display:none;margin:30px auto 0;font-family:"Snell Roundhand","Segoe Script",cursive;font-size:30px;color:#607b8f}.scroll-note{margin-top:30px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#98a3aa}.card{position:relative;overflow:hidden;margin-top:16px;border-radius:28px;background:rgba(255,253,250,.92);border:1px solid rgba(60,77,88,.07);box-shadow:var(--shadow)}.section{padding:30px 22px}.label{font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}.title{margin:8px 0 0;font-family:"Iowan Old Style","Baskerville","Times New Roman",serif;font-size:39px;line-height:1;font-weight:400;color:#425866}.timeline{margin-top:26px;padding-left:28px;position:relative}.timeline:before{content:"";position:absolute;left:7px;top:7px;bottom:7px;width:1px;background:var(--line)}.event{position:relative;padding:0 0 28px}.event:last-child{padding-bottom:0}.event:before{content:"";position:absolute;left:-27px;top:8px;width:10px;height:10px;border-radius:50%;background:#fff;border:3px solid var(--blue3);box-shadow:0 0 0 5px rgba(127,152,170,.10)}.time{font-family:"Iowan Old Style","Baskerville",serif;font-size:42px;line-height:1;color:#344a58}.event-name{margin-top:5px;font-size:13px;font-weight:650;letter-spacing:.06em;text-transform:uppercase}.address{margin-top:6px;color:var(--muted);font-size:13px;line-height:1.5}.optional{display:inline-block;margin-top:8px;padding:5px 9px;border-radius:999px;background:#edf3f7;color:#6b8394;font-size:9px;letter-spacing:.12em;text-transform:uppercase}.map{display:inline-flex;align-items:center;gap:7px;margin-top:13px;padding:10px 13px;border-radius:999px;text-decoration:none;color:#405867;background:#dfe9ef;font-size:11px;font-weight:600;letter-spacing:.04em}.map svg{width:14px;height:14px}.split{background:linear-gradient(145deg,#fffdfa 0 60%,#e5edf2 60% 100%)}.dress p,.flowers p{margin:17px 0 0;font-family:"Iowan Old Style","Baskerville",serif;font-size:23px;line-height:1.45;color:#4f5f69}.fine{font-size:12px;line-height:1.65;color:var(--muted);margin-top:12px}.flowers{background:radial-gradient(circle at 88% 20%,rgba(221,233,240,.85),transparent 27%),#fffdfa}.flowermark{position:absolute;right:17px;top:14px;font-family:"Iowan Old Style",serif;font-size:74px;color:rgba(112,139,157,.12);transform:rotate(12deg)}.footer{text-align:center;padding:46px 16px 10px}.script{font-family:"Snell Roundhand","Segoe Script",cursive;font-size:31px;color:#647f91}.small{margin-top:11px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#929ca2}
+</style>
+<style>
+/* ACTIVE SNOW */
+.snow-layer{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  overflow:hidden;
+  z-index:9999;
+}
+.snowflake{
+  position:absolute;
+  top:-12vh;
+  color:rgba(255,255,255,.96);
+  text-shadow:0 1px 5px rgba(95,124,145,.24);
+  will-change:transform,opacity;
+  animation-name:snowFall,snowSway;
+  animation-timing-function:linear,ease-in-out;
+  animation-iteration-count:infinite,infinite;
+}
+@keyframes snowFall{
+  0%{transform:translate3d(0,-12vh,0) rotate(0deg);opacity:0}
+  7%{opacity:1}
+  92%{opacity:.95}
+  100%{transform:translate3d(var(--drift),112vh,0) rotate(360deg);opacity:0}
+}
+@keyframes snowSway{
+  0%,100%{margin-left:0}
+  50%{margin-left:var(--sway)}
+}
+@media (prefers-reduced-motion: reduce){
+  .snow-layer{display:none}
+}
+</style>
+
+</head><body>
+<div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+<div class="page"><header class="hero"><div class="eyebrow">уже совсем скоро</div><div class="date">05.12.2026</div><div class="names">Евгений и Дарья</div><div class="subtitle">До нашего дня осталось совсем немного 🤍</div><div class="countdown" id="countdown"><div class="unit"><strong id="days">00</strong><span>дней</span></div><div class="unit"><strong id="hours">00</strong><span>часов</span></div><div class="unit"><strong id="minutes">00</strong><span>минут</span></div><div class="unit"><strong id="seconds">00</strong><span>секунд</span></div></div><div class="today" id="today">Сегодня наш день 🤍</div><div class="scroll-note">важное перед встречей ↓</div></header>
+<section class="card section"><div class="label">тайминг</div><h2 class="title">Где встречаемся</h2><div class="timeline"><div class="event"><div class="time">13:00</div><div class="event-name">Регистрация</div><div class="address">Таганский Дворец бракосочетания<br>Москва, Таганская улица, 44</div><span class="optional">по желанию</span><br><a class="map" href="https://yandex.ru/maps/?text=%D0%A2%D0%B0%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86%20%D0%B1%D1%80%D0%B0%D0%BA%D0%BE%D1%81%D0%BE%D1%87%D0%B5%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%2C%20%D0%A2%D0%B0%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%2044%2C%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0" target="_blank">Открыть в картах</a></div><div class="event"><div class="time">15:00</div><div class="event-name">Сбор гостей</div><div class="address">Mascot Loft &amp; Studio<br>Москва, Головинское шоссе, 11</div><a class="map" href="https://yandex.ru/maps/?text=Mascot%20Loft%20%26%20Studio%2C%20%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%2011%2C%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0" target="_blank">Открыть в картах</a></div></div></section>
+<section class="card section split dress"><div class="label">dress code</div><h2 class="title">В любимых оттенках</h2><p>Наша свадьба будет оформлена в нежно-голубых оттенках 🩵</p><div class="fine">Будем рады однотонным образам в любимых цветах. Просим лишь избегать активных принтов.</div></section>
+<section class="card section flowers"><div class="flowermark">❀</div><div class="label">небольшое напоминание</div><h2 class="title">Про цветы</h2><p>После свадьбы мы сразу уезжаем в путешествие.</p><div class="fine">Поэтому очень просим не дарить нам букеты — мы просто не успеем ими насладиться 🤍</div></section>
+<footer class="footer"><div class="script">До встречи 5 декабря 🤍</div><div class="small">Евгений и Дарья</div></footer></div>
+<script>const target=new Date("2026-12-05T13:00:00+03:00").getTime(),d=document.getElementById("days"),h=document.getElementById("hours"),m=document.getElementById("minutes"),s=document.getElementById("seconds"),box=document.getElementById("countdown"),today=document.getElementById("today");function pad(n){return String(n).padStart(2,"0")}function tick(){const diff=target-Date.now();if(diff<=0){box.style.display="none";today.style.display="block";return}d.textContent=pad(Math.floor(diff/86400000));h.textContent=pad(Math.floor(diff%86400000/3600000));m.textContent=pad(Math.floor(diff%3600000/60000));s.textContent=pad(Math.floor(diff%60000/1000))}tick();setInterval(tick,1000);</script>
+<script>
+(function(){
+  const layer = document.getElementById('snowLayer');
+  if(!layer) return;
+
+  const count = 78;
+  const glyphs = ['❄','❅','❆','•'];
+
+  for(let i=0;i<count;i++){
+    const f=document.createElement('span');
+    f.className='snowflake';
+
+    const size = 8 + Math.random()*18;
+    const duration = 6 + Math.random()*9;
+    const delay = -(Math.random()*duration);
+    const left = Math.random()*100;
+    const drift = (-70 + Math.random()*140) + 'px';
+    const sway = (-28 + Math.random()*56) + 'px';
+    const opacity = 0.45 + Math.random()*0.55;
+
+    f.textContent = glyphs[Math.floor(Math.random()*glyphs.length)];
+    f.style.left = left + 'vw';
+    f.style.fontSize = size + 'px';
+    f.style.opacity = opacity;
+    f.style.setProperty('--drift',drift);
+    f.style.setProperty('--sway',sway);
+    f.style.animationDuration = duration+'s', (2.5+Math.random()*3)+'s';
+    f.style.animationDelay = delay+'s', (Math.random()*-4)+'s';
+
+    layer.appendChild(f);
+  }
+})();
+</script>
+
+</body></html>
